@@ -16,6 +16,8 @@ async def main():
         sheepList.append(Sheep.Sheep())
         sheepList[i].randomizePositions()
 
+    sheepList = Sheep.SheepHandler.SortSheep(sheepList)
+
     running = True
     while running:
         for event in pygame.event.get():
